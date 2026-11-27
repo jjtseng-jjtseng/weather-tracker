@@ -1,1 +1,12 @@
+name: Weather Agent
 
+on:
+  schedule:
+    - cron: '0 7,12,17,22 * * *'
+  workflow_dispatch:
+
+jobs:
+  update-weather:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
