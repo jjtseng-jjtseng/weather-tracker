@@ -36,6 +36,18 @@ def get_forecast(lat, lon):
     response = requests.get(url, params=params)
     return response.json()
 
+The exact parameter names are mechanical conventions, so use these directly:
+
+def get_current_weather(lat, lon):
+    url = "https://api.open-meteo.com/v1/forecast"
+    params = {
+        "latitude": lat,
+        "longitude": lon,
+        "current": "temperature_2m",
+        "timezone": "America/Los_Angeles"
+    }
+    response = requests.get(url, params=params)
+    return response.json()
 today = date.today()
 current_year = today.year
 
