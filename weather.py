@@ -37,7 +37,7 @@ def get_forecast(lat, lon):
     response = requests.get(url, params=params)
     return response.json()
 
-The exact parameter names are mechanical conventions, so use these directly:
+# The exact parameter names are mechanical conventions, so use these directly:
 
 def get_current_weather(lat, lon):
     url = "https://api.open-meteo.com/v1/forecast"
