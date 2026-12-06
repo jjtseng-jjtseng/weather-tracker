@@ -85,7 +85,10 @@ forecast_df = pd.DataFrame({
     "max_temp": forecast_data["daily"]["temperature_2m_max"],
     "min_temp": forecast_data["daily"]["temperature_2m_min"]
 })
+# Give the current Celsius reading a clear name so we can reference it later
+ temp_c = current_temp
 
+ temp_f = round(temp_c * 9/5 + 32, 1)
 # Results
 print(f"Weather analysis for {LOCATION_NAME}")
 print("=" * 40)
